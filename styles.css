@@ -152,16 +152,10 @@ img { max-width: 100%; display: block; }
 .union-status {
   width: 100%;
   max-width: 32rem;
-  margin-top: 1.5rem;
+  margin-top: .4rem;
   border-collapse: collapse;
   font-size: 1rem;
   line-height: 1.4;
-}
-.union-status caption {
-  padding-bottom: .5rem;
-  text-align: start;
-  font-weight: 700;
-  color: var(--navy);
 }
 .union-status th, .union-status td {
   padding: .55rem 0;
